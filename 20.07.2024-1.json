@@ -1,0 +1,25 @@
+{
+    "name": "Emma Oconnor",
+    "age": 98,
+    "address": {
+        "street": "Bradley Crescent",
+        "city": "Nathanielborough",
+        "state": "Delaware",
+        "zip": "07247"
+    },
+    "contact": {
+        "phone": "605-363-9511x4618",
+        "servicePhone": "800242361"
+    },
+    "birthday": "1927-16-01",
+    "ip": "223.72.220.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern past represent national course behind help. Away agency reality arm hand sport friend. Now yet thus avoid real thing direction.",
+        "bio": "Direction interview think guy deal shake. Sort a science at notice majority avoid. Central difficult artist choice already."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
