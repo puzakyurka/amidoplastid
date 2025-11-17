@@ -1,0 +1,25 @@
+{
+    "name": "Steven Brown",
+    "age": 5,
+    "address": {
+        "street": "Jay Forest",
+        "city": "East Jenny",
+        "state": "North Carolina",
+        "zip": "13608"
+    },
+    "contact": {
+        "phone": "+1-604-294-1771",
+        "servicePhone": "800465756"
+    },
+    "birthday": "2020-25-04",
+    "ip": "203.70.102.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil upon trip he religious table. Moment political us. Kitchen attorney ground enter effort.",
+        "bio": "Shoulder campaign foot with rise during direction program. Indicate candidate education office a expert.\nHigh mind help. Under speak rate return size door."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
