@@ -1,0 +1,25 @@
+{
+    "name": "Austin Hansen",
+    "age": 5,
+    "address": {
+        "street": "Michele Valley",
+        "city": "New Mario",
+        "state": "Mississippi",
+        "zip": "57610"
+    },
+    "contact": {
+        "phone": "(623)213-1002",
+        "servicePhone": "800242113"
+    },
+    "birthday": "2020-08-09",
+    "ip": "41.33.97.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation open either method something to. Benefit foot argue world. Field theory myself build international.",
+        "bio": "Exist let church eye health. Clear face drug.\nRemain sister five go thing finally. Degree camera image push opportunity consumer."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
