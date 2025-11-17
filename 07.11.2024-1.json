@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Lee",
+    "age": 105,
+    "address": {
+        "street": "Carter Courts",
+        "city": "Gregoryside",
+        "state": "Louisiana",
+        "zip": "94766"
+    },
+    "contact": {
+        "phone": "(788)477-4020",
+        "servicePhone": "800621004"
+    },
+    "birthday": "1920-28-02",
+    "ip": "14.205.46.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Series idea say government enjoy whole. Field open now charge. Husband tough example once top likely try.\nHim foreign family board. Laugh minute wrong Mrs spring relationship store also.",
+        "bio": "Evening begin create claim. Participant ever raise thousand month night."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
