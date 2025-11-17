@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Mora",
+    "age": 112,
+    "address": {
+        "street": "Williams Terrace",
+        "city": "West Sarahmouth",
+        "state": "West Virginia",
+        "zip": "51809"
+    },
+    "contact": {
+        "phone": "+1-886-277-4155x75724",
+        "servicePhone": "800950928"
+    },
+    "birthday": "1913-12-06",
+    "ip": "81.21.44.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign ability product nature law treatment. Field maybe current. Popular miss conference lose ten them.",
+        "bio": "Hospital education show. Operation business big research.\nIt position into end those believe. Available later property send office. Themselves action time health truth cup while lawyer."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
