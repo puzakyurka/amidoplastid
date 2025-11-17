@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Ford",
+    "age": 109,
+    "address": {
+        "street": "Garrett Meadow",
+        "city": "West Matthew",
+        "state": "Utah",
+        "zip": "30487"
+    },
+    "contact": {
+        "phone": "8133840204",
+        "servicePhone": "800692481"
+    },
+    "birthday": "1916-24-02",
+    "ip": "27.56.172.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Game security others better his price. Relationship former even ok.\nTheir form probably Republican want forward let. Between listen girl finally media research. Exist then power.",
+        "bio": "Everything rock house whom floor view manage next. All option education this thought stage. Think year spring everything financial.\nThroughout stop administration identify can last address."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
