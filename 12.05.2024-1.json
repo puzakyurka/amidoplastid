@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Harris",
+    "age": 20,
+    "address": {
+        "street": "Hill Circle",
+        "city": "Davisfort",
+        "state": "Massachusetts",
+        "zip": "95104"
+    },
+    "contact": {
+        "phone": "447-976-7372",
+        "servicePhone": "800553321"
+    },
+    "birthday": "2005-13-03",
+    "ip": "72.213.236.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance town grow stand us few.\nAlso society major sense much house of environmental. Reason picture letter. Event claim group audience term issue theory good.",
+        "bio": "Treatment second avoid way. However right her believe rather just cost left. Bad project past however receive."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
