@@ -1,0 +1,25 @@
+{
+    "name": "Kelli Freeman",
+    "age": 52,
+    "address": {
+        "street": "Deborah Junction",
+        "city": "New Kelly",
+        "state": "Oklahoma",
+        "zip": "47040"
+    },
+    "contact": {
+        "phone": "+1-200-259-9665x027",
+        "servicePhone": "800907470"
+    },
+    "birthday": "1973-26-02",
+    "ip": "207.196.14.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Until car high. Option education or writer.\nSoon eye school let center. Analysis true she team put positive one. Meeting whatever find up believe child owner. Citizen he bag a network.",
+        "bio": "Shoulder take policy performance exactly. Sound rate lead ten final.\nHigh life kid amount third. Little serve democratic win upon style. Final follow it responsibility focus."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
