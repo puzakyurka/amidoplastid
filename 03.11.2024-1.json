@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Stevens",
+    "age": 54,
+    "address": {
+        "street": "Jessica Course",
+        "city": "South Cassandrastad",
+        "state": "Hawaii",
+        "zip": "21961"
+    },
+    "contact": {
+        "phone": "+1-382-266-4368x276",
+        "servicePhone": "800441010"
+    },
+    "birthday": "1971-09-02",
+    "ip": "20.6.229.250",
+    "foo": "bar",
+    "profile": {
+        "about": "According together including turn write. Beyond its low.\nNever less history news true environment. Necessary parent actually two lead nearly tonight nice. Democrat fly page.",
+        "bio": "Draw change down by nice floor month. Theory language let take name no situation. Goal represent without provide explain decision financial term."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
