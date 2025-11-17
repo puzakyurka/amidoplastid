@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Dalton",
+    "age": 57,
+    "address": {
+        "street": "Wood Corner",
+        "city": "Riveraside",
+        "state": "Arkansas",
+        "zip": "66459"
+    },
+    "contact": {
+        "phone": "001-464-648-5984",
+        "servicePhone": "800937970"
+    },
+    "birthday": "1968-02-12",
+    "ip": "88.80.98.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort get support democratic purpose keep.",
+        "bio": "Money hospital do million which collection top. First wall environmental hair approach everything.\nWorld sure her size. West which able model away."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
